@@ -1,0 +1,12 @@
+<html>
+    <head>
+        <title>Break tag</title>
+        </head>
+        <body>
+          <h1>student Inforamation</h1>
+           name:B S Mahesh<br>
+           dept:CSE<br>
+           college:kluniversity<br>
+            <h2 style="background-color:rgb(233, 157, 17);">Orange</h1>
+        </body>
+        </html>
